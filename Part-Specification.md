@@ -25,4 +25,4 @@ Note: This is a working standard and will be updated over time, without warning,
 * **scale** - number[3] - Default scale of the part. Format: `x, y, z`
 * **rotation** - number[3] - Default rotation of the part. Format: `x, y, z`
 * **tint** number[number[3], number[3], number[3]] - TODO
-* **textures** - string[] - NOT CURRENTLY USED - Array of UUIDs for textures this part can use
+* **textures** - string[] - Array of UUIDs for textures this part can use. Only one texture is supported at this time and the UUID must match the part UUID
